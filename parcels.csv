@@ -1,0 +1,7 @@
+parcel_id,destination,weight,value,deadline,priority
+P101,A,2,90,2,High
+P102,B,3,70,4,Medium
+P103,C,4,100,3,High
+P104,D,5,120,6,Low
+P105,E,2,80,1,High
+P106,B,3,60,5,Medium

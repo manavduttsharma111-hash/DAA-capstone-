@@ -1,0 +1,10 @@
+from,to,distance
+Warehouse,A,4
+Warehouse,B,6
+A,B,2
+A,C,5
+B,C,3
+B,D,7
+C,D,2
+C,E,6
+D,E,3
