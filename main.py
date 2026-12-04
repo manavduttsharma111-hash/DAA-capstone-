@@ -42,7 +42,7 @@ with st.sidebar:
     page = st.radio("WORKSPACE", pages)
     st.divider()
     st.caption("DAA Individual Capstone")
-    st.caption("Niriksha Tiwari | 2501730353")
+    st.caption("Manav Dutt Sharma | 2501730346")
 
 st.markdown('<div class="hero"><div class="tag" style="color:#e6b99f">DELIVERY INTELLIGENCE / DAA PROJECT</div><h1>Smart Courier Delivery System</h1><p>Prioritize parcels, optimize vehicle capacity and plan efficient delivery routes.</p></div>', unsafe_allow_html=True)
 
